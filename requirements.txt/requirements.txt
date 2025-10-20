@@ -1,0 +1,10 @@
+# AI量化交易机器人依赖包
+ccxt==4.1.73
+pandas==2.0.3
+numpy==1.24.3
+scikit-learn==1.3.0
+schedule==1.2.0
+requests==2.31.0
+python-dotenv==1.0.0
+matplotlib==3.7.2
+TA-Lib==0.4.28  # 技术指标库

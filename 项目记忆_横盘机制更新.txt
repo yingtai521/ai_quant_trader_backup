@@ -1,0 +1,19 @@
+【横盘退出机制 - 最终确认版】
+
+触发条件：
+✅ 加仓2次后开始监测
+✅ 必须处于浮盈状态  
+✅ 价格处于横盘震荡
+
+退出规则：
+⏰ 横盘持续1小时则退出
+🔄 每次加仓后1小时计时重置
+🎯 加仓5次后转为3%追踪止盈
+
+关键参数：
+max_pyramid_levels = 5
+consolidation_start_after = 2  
+consolidation_exit_hours = 1
+trailing_stop_trigger = 0.03
+
+状态：需要验证代码实现是否与规则一致
